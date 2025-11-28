@@ -34,8 +34,31 @@ My first idea was a “comic effect.”
 
 ***
 
-작업에 앞서 p5js라는 툴을 공부하기 시작했다. 다양한 유튜브 튜토리얼과 LLM의 도움을 받아 여러 습작을 제작했고 특히 카메라와 관련된 예제를 많이 공부했다.
+Before getting into the work, I started studying p5.js using many tutorial videos and LLMs
 
 
-[Endless Ratatouille](https://editor.p5js.org/woosung/sketches/4auhhUVH-)
+https://editor.p5js.org/woosung/sketches/4auhhUVH-
+
+https://editor.p5js.org/woosung/sketches/0F0NupZG9
+
+
+During the process of studying, I realized that my original idea wasn’t much different from an Instagram filter, so I scrapped it and began searching for a new one. I wanted to include something more personal, and I decided to use my own situation — being an exchange student studying abroad — as the theme.
+
+Then I came across a tutorial that used typography, and I thought I could connect it to the language issues I’ve been experiencing. That’s when I decided on my new topic.
+
+***
+
+### Intangible French
+
+* On the canvas, Korean sentences and French sentences float around.
+* Using ml5’s handPose model, the hand is tracked.
+* When the hand approaches, the French sentences slip away, and only the Korean sentences come closer.
+* The Korean that approaches changes color, making it visually distinct from the French.
+
+In Korean, there is an idiomatic expression that literally translates to “~~ doesn’t fit in my hands,” which means “something doesn’t go the way you want” or “you can’t quite grasp it.”
+I used this expression to describe my current situation.
+
+https://hehasaheartofgold.github.io/Body-Language/hand.html
+
+***
 
