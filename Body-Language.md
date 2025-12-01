@@ -78,7 +78,7 @@ I turned off the camera display and showed only the hand skeleton to increase th
 
 ![letters](https://github.com/user-attachments/assets/d7f8dddc-d4d6-4612-9045-d54a52bea711)
 
-In the background, I arranged French and Korean sentences randomly.
+In the background, I arranged French and Korean sentences randomly.(The content of the sentences is based on things I will mainly be doing abroad.)
 
 ![test1](https://github.com/user-attachments/assets/8b0932fb-5e9a-48c9-86dd-6f5ef4c92cc8)
 
