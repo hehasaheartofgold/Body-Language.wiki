@@ -1,5 +1,3 @@
-# **Body-Language**
-
 **Woosung Park** | ESAD-orleans | DAD | Nouvelles Narrations Numériques 
 
 ***
