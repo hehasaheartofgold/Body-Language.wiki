@@ -132,7 +132,9 @@ I designed the project to be responsive, taking mobile environments into conside
 
 ![body](https://github.com/user-attachments/assets/63384bb6-163a-4b26-b6f3-f15ad65a5b7c)
 
-![mobile](https://github.com/user-attachments/assets/718971e2-3188-4fa8-bad6-8b9f96f89c8b)
+![ScreenRecording_12-01-2025 11-52-24_1-0010 중간](https://github.com/user-attachments/assets/259002d5-6162-4ca7-8955-28dcc3500e4c)
+![ScreenRecording_12-01-2025 11-52-24_1-0009 중간](https://github.com/user-attachments/assets/9f236601-defd-4e52-9f31-5d74f947840e)
+
 
 
 
