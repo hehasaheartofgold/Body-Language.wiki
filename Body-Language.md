@@ -11,12 +11,28 @@ I wanted the work to be accessible to anyone, so I avoided controllers or system
 
 While considering the simplest form of interaction, I thought of the 'body', and eventually decided to create a work that uses the body as the interface.
 
+/
+
+L’objectif de ce cours était de créer nos propres œuvres en utilisant des médias numériques.
+
+Le thème comme le médium étaient libres, et même s’il est courant de commencer par choisir un thème, j’ai décidé de partir d’abord du médium.
+
+Je n’ai pas choisi un médium précis immédiatement, mais je savais que je voulais créer une œuvre basée sur l’interaction, et j’ai longuement réfléchi à la forme d’interaction la plus adaptée.
+
+Je voulais que le travail soit accessible à tout le monde, j’ai donc évité les manettes ou les systèmes nécessitant des règles d’utilisation prédéfinies.
+
 ***
 
 While searching for a medium that would allow easy use of the human body, 
 
 
 I discovered ml5, a p5.js-based machine learning library, and decided to work with it. 
+
+/
+
+En cherchant la forme d’interaction la plus simple, 
+
+j’ai pensé au corps, et j’ai finalement décidé de créer une œuvre qui utilise le corps comme interface.
 
 [ml5js.org](https://ml5js.org/)
 
