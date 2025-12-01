@@ -123,18 +123,18 @@ I titled the work “Body Language” and planned another series using a differe
 
 ### combine to web
 
-I combined the two works into a single web project. Since both pieces are based on p5.js, moving them to the web was straightforward.
-
-
-I designed the project to be responsive, taking mobile environments into consideration.
-***
-
-
 ![body](https://github.com/user-attachments/assets/63384bb6-163a-4b26-b6f3-f15ad65a5b7c)
 
+I combined the two works into a single web project. Since both pieces are based on p5.js, moving them to the web was straightforward.
+[Body Language](https://hehasaheartofgold.github.io/Body-Language/index.html)
+
+***
+
 ![ScreenRecording_12-01-2025 11-52-24_1-0010 중간](https://github.com/user-attachments/assets/259002d5-6162-4ca7-8955-28dcc3500e4c)
+
 ![ScreenRecording_12-01-2025 11-52-24_1-0009 중간](https://github.com/user-attachments/assets/9f236601-defd-4e52-9f31-5d74f947840e)
 
+I designed the project to be responsive, taking mobile environments into consideration.
 
 
 
