@@ -132,6 +132,8 @@ I designed the project to be responsive, taking mobile environments into conside
 
 ![body](https://github.com/user-attachments/assets/63384bb6-163a-4b26-b6f3-f15ad65a5b7c)
 
+![mobile](https://github.com/user-attachments/assets/718971e2-3188-4fa8-bad6-8b9f96f89c8b)
+
 
 
 
