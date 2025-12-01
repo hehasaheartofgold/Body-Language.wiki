@@ -121,7 +121,7 @@ I titled the work “Body Language” and planned another series using a differe
 
 ***
 
-<img width="3548" height="2304" alt="화면 기록 2025-12-01 오전 11 44 04-0008" src="https://github.com/user-attachments/assets/ea28a54d-2b99-457b-b0f2-65bac72fcebe" />
+<alt="화면 기록 2025-12-01 오전 11 44 04-0008" src="https://github.com/user-attachments/assets/ea28a54d-2b99-457b-b0f2-65bac72fcebe" />
 
 
 
