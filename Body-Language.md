@@ -88,7 +88,12 @@ I then added interactions between the hand’s keypoints and the sentences.
 
 
 
+I increased the number of sentences and changed their colors to make the two languages harder to distinguish.
+When they interact with the keypoints, their colors change, allowing them to be distinguished only at that moment.
 
+***
+
+# process
 
 
 
