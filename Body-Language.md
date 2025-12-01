@@ -126,6 +126,7 @@ I titled the work “Body Language” and planned another series using a differe
 ![body](https://github.com/user-attachments/assets/63384bb6-163a-4b26-b6f3-f15ad65a5b7c)
 
 I combined the two works into a single web project. Since both pieces are based on p5.js, moving them to the web was straightforward.
+
 [Body Language](https://hehasaheartofgold.github.io/Body-Language/index.html)
 
 ***
