@@ -76,13 +76,15 @@ I first imported ml5’s Handpose model. Since it uses the webcam, I horizontall
 
 I turned off the camera display and showed only the hand skeleton to increase the visibility of the hand.
 
-<img width="1543" height="538" alt="handpose-keypoints-map-1" src="https://github.com/user-attachments/assets/bc7cadc3-47cf-4fad-bc1c-fcb3cc394a22" />
+![test1](https://github.com/user-attachments/assets/8b0932fb-5e9a-48c9-86dd-6f5ef4c92cc8)
 
 In the background, I arranged French and Korean sentences randomly.
 
 I then added interactions between the hand’s keypoints and the sentences.
 * The French sentences move away when they get closer than a certain distance to a keypoint.
 * Under the same condition, the Korean sentences move toward the keypoint.
+
+
 
 
 
