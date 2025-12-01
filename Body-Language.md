@@ -112,14 +112,14 @@ Although bodySegmentation can normally distinguish detailed body parts, this pro
 
 
 ![body](https://github.com/user-attachments/assets/cc4c37de-ee96-48c9-be59-96332b4bbb04)
-I inverted the colors and replaced the white areas of the body on the canvas with Korean text.
 
 
 ![Adobe Express - 화면 기록 2025-11-25 오후 2 00 14](https://github.com/user-attachments/assets/0e00467e-837e-4474-bdc6-25f2a1ae07e1)
 
 
+I inverted the colors and replaced the white areas of the body on the canvas with Korean text.
+
 ![Adobe Express - 화면 기록 2025-11-25 오후 2 57 53](https://github.com/user-attachments/assets/f1314d80-b742-4ba3-8ea6-49b6631cc749)
-I placed French sentences randomly across the canvas and set them to move away whenever they came within a certain distance of the Korean text.
 
 ![Adobe Express - 화면 기록 2025-11-25 오후 4 24 30 (1)](https://github.com/user-attachments/assets/1f92ba33-aed7-4abc-8e1a-310fcbf76c90)
 I placed French sentences randomly across the canvas and set them to move away whenever they came within a certain distance of the Korean text.
