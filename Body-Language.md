@@ -116,14 +116,13 @@ I inverted the colors and replaced the white areas of the body on the canvas wit
 
 
 ![Adobe Express - 화면 기록 2025-11-25 오후 2 00 14](https://github.com/user-attachments/assets/0e00467e-837e-4474-bdc6-25f2a1ae07e1)
-To make the silhouette clear, I went through several rounds of adjustments.
-(The sentences were taken from the same array used in the previous project.)
 
 
 ![Adobe Express - 화면 기록 2025-11-25 오후 2 57 53](https://github.com/user-attachments/assets/f1314d80-b742-4ba3-8ea6-49b6631cc749)
 I placed French sentences randomly across the canvas and set them to move away whenever they came within a certain distance of the Korean text.
 
 ![Adobe Express - 화면 기록 2025-11-25 오후 4 24 30 (1)](https://github.com/user-attachments/assets/1f92ba33-aed7-4abc-8e1a-310fcbf76c90)
+I placed French sentences randomly across the canvas and set them to move away whenever they came within a certain distance of the Korean text.
 
 
 ***
