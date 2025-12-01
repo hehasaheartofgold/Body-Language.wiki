@@ -104,6 +104,11 @@ I titled the work “Body Language” and planned another series using a differe
 
 # process
 
+![parts](https://github.com/user-attachments/assets/3069488a-a56a-455b-bd08-07eae6bbe3b0)
+
+
+![body](https://github.com/user-attachments/assets/cc4c37de-ee96-48c9-be59-96332b4bbb04)
+
 
 
 
