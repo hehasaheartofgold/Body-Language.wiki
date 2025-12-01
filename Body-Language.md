@@ -132,7 +132,6 @@ I combined the two works into a single web project. Since both pieces are based 
 ***
 
 ![ScreenRecording_12-01-2025 11-52-24_1-0010 중간](https://github.com/user-attachments/assets/259002d5-6162-4ca7-8955-28dcc3500e4c)
-
 ![ScreenRecording_12-01-2025 11-52-24_1-0009 중간](https://github.com/user-attachments/assets/9f236601-defd-4e52-9f31-5d74f947840e)
 
 I designed the project to be responsive, taking mobile environments into consideration.
