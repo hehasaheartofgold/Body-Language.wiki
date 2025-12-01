@@ -74,7 +74,7 @@ I first imported ml5’s Handpose model. Since it uses the webcam, I horizontall
 
 ![hands](https://github.com/user-attachments/assets/11d2b353-17a8-433f-9752-f2b1c1f15b78)
 
-I turned off the camera display and highlighted only the hand joints to increase the visibility of the hand.
+I turned off the camera display and showed only the hand skeleton to increase the visibility of the hand.
 
 <img width="1543" height="538" alt="handpose-keypoints-map-1" src="https://github.com/user-attachments/assets/bc7cadc3-47cf-4fad-bc1c-fcb3cc394a22" />
 
