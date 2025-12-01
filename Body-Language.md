@@ -76,7 +76,7 @@ I first imported ml5’s Handpose model. Since it uses the webcam, I horizontall
 
 I turned off the camera display and showed only the hand skeleton to increase the visibility of the hand.
 
-![alt](https://github.com/user-attachments/assets/d7f8dddc-d4d6-4612-9045-d54a52bea711)
+![letters](https://github.com/user-attachments/assets/d7f8dddc-d4d6-4612-9045-d54a52bea711)
 
 In the background, I arranged French and Korean sentences randomly.
 
