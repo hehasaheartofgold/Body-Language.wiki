@@ -52,7 +52,7 @@ Then I came across a tutorial that used typography, and I thought I could connec
 
 ***
 
-### Intangible French
+### plan_hand 
 
 * On the canvas, Korean sentences and French sentences float around.
 * Using ml5’s handPose model, the hand is tracked.
@@ -96,6 +96,8 @@ When they interact with the keypoints, their colors change, allowing them to be 
 ***
 
 I titled the work “Body Language” and planned another series using a different ml5 model.
+
+### plan_body
 
 * The ml5 bodySegmentation model detects the human body.
 * The detected body is filled with Korean sentences, forming a silhouette.
