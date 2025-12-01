@@ -70,9 +70,19 @@ https://hehasaheartofgold.github.io/Body-Language/hand.html
 
 ![tracking](https://github.com/user-attachments/assets/e23b856c-b3b0-42e1-8378-82631f66690b)
 
-ml5의 
+I first imported ml5’s Handpose model. Since it uses the webcam, I horizontally flipped the screen so that the movement appears like a mirror for the user’s convenience.
 
 ![hands](https://github.com/user-attachments/assets/11d2b353-17a8-433f-9752-f2b1c1f15b78)
+
+I turned off the camera display and highlighted only the hand joints to increase the visibility of the hand.
+
+<img width="1543" height="538" alt="handpose-keypoints-map-1" src="https://github.com/user-attachments/assets/bc7cadc3-47cf-4fad-bc1c-fcb3cc394a22" />
+
+In the background, I arranged French and Korean sentences randomly.
+
+I then added interactions between the hand’s keypoints and the sentences.
+* The French sentences move away when they get closer than a certain distance to a keypoint.
+* Under the same condition, the Korean sentences move toward the keypoint.
 
 
 
