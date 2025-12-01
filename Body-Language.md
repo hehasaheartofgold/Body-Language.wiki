@@ -1,6 +1,6 @@
 # **Body-Language**
 
-### **Woosung Park** | ESAD-orleans | DAD | Nouvelles Narrations Numériques 
+**Woosung Park** | ESAD-orleans | DAD | Nouvelles Narrations Numériques 
 
 ***
 The goal of this class was to create our own works using digital media.
