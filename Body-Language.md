@@ -42,7 +42,11 @@ https://editor.p5js.org/woosung/sketches/4auhhUVH-
 https://editor.p5js.org/woosung/sketches/0F0NupZG9
 
 
-During the process of studying, I realized that my original idea wasn’t much different from an Instagram filter, so I scrapped it and began searching for a new one. I wanted to include something more personal, and I decided to use my own situation — being an exchange student studying abroad — as the theme.
+During the process of studying, I realized that my original idea wasn’t much different from an Instagram filter.
+
+![filtre-instagram](https://github.com/user-attachments/assets/f0d536cc-135c-477a-9606-92987cde2e28)
+
+so I scrapped it and began searching for a new one. I wanted to include something more personal, and I decided to use my own situation — being an exchange student studying abroad — as the theme.
 
 Then I came across a tutorial that used typography, and I thought I could connect it to the language issues I’ve been experiencing. That’s when I decided on my new topic.
 
