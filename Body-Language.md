@@ -123,6 +123,10 @@ I titled the work “Body Language” and planned another series using a differe
 
 ### combine to web
 
+I combined the two works into a single web project. Since both pieces are based on p5.js, moving them to the web was straightforward.
+
+
+I designed the project to be responsive, taking mobile environments into consideration.
 ***
 
 
