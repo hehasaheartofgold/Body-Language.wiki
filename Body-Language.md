@@ -95,6 +95,12 @@ When they interact with the keypoints, their colors change, allowing them to be 
 
 ***
 
+I titled the work “Body Language” and planned another series using a different ml5 model.
+
+I use ml5’s bodySegmentation model to detect the human body.
+The person’s body is filled with Korean sentences, forming a silhouette.
+French sentences are placed in the background.
+The Korean sentences push away any French sentences that come within a certain distance.
 
 # process
 
