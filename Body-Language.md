@@ -107,15 +107,13 @@ I titled the work “Body Language” and planned another series using a differe
 ![parts](https://github.com/user-attachments/assets/3069488a-a56a-455b-bd08-07eae6bbe3b0)
 
 ![masktype](https://github.com/user-attachments/assets/33493cc9-b3bf-4379-9e94-b213420d3a25)
+
 I imported ml5’s bodySegmentation model.
 Although bodySegmentation can normally distinguish detailed body parts, this project did not require part-level separation, so I used the “person” mask type instead.
 
-
 ![body](https://github.com/user-attachments/assets/cc4c37de-ee96-48c9-be59-96332b4bbb04)
 
-
 ![Adobe Express - 화면 기록 2025-11-25 오후 2 00 14](https://github.com/user-attachments/assets/0e00467e-837e-4474-bdc6-25f2a1ae07e1)
-
 
 I inverted the colors and replaced the white areas of the body on the canvas with Korean text.
 
@@ -125,6 +123,7 @@ To make the silhouette clear, I went through several rounds of adjustments.
 (The sentences were taken from the same array used in the previous project.)
 
 ![Adobe Express - 화면 기록 2025-11-25 오후 4 24 30 (1)](https://github.com/user-attachments/assets/1f92ba33-aed7-4abc-8e1a-310fcbf76c90)
+
 I placed French sentences randomly across the canvas and set them to move away whenever they came within a certain distance of the Korean text.
 
 
