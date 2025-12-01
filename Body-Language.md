@@ -13,13 +13,13 @@ While considering the simplest form of interaction, I thought of the 'body', and
 
 /
 
-L’objectif de ce cours était de créer nos propres œuvres en utilisant des médias numériques.
+_L’objectif de ce cours était de créer nos propres œuvres en utilisant des médias numériques._
 
-Le thème comme le médium étaient libres, et même s’il est courant de commencer par choisir un thème, j’ai décidé de partir d’abord du médium.
+_Le thème comme le médium étaient libres, et même s’il est courant de commencer par choisir un thème, j’ai décidé de partir d’abord du médium._
 
-Je n’ai pas choisi un médium précis immédiatement, mais je savais que je voulais créer une œuvre basée sur l’interaction, et j’ai longuement réfléchi à la forme d’interaction la plus adaptée.
+_Je n’ai pas choisi un médium précis immédiatement, mais je savais que je voulais créer une œuvre basée sur l’interaction, et j’ai longuement réfléchi à la forme d’interaction la plus adaptée._
 
-Je voulais que le travail soit accessible à tout le monde, j’ai donc évité les manettes ou les systèmes nécessitant des règles d’utilisation prédéfinies.
+_Je voulais que le travail soit accessible à tout le monde, j’ai donc évité les manettes ou les systèmes nécessitant des règles d’utilisation prédéfinies._
 
 ***
 
@@ -30,9 +30,9 @@ I discovered ml5, a p5.js-based machine learning library, and decided to work wi
 
 /
 
-En cherchant la forme d’interaction la plus simple, 
+_En cherchant un médium permettant d’utiliser facilement le corps humain, _
 
-j’ai pensé au corps, et j’ai finalement décidé de créer une œuvre qui utilise le corps comme interface.
+_j’ai découvert ml5, une bibliothèque de machine learning basée sur p5.js, et j’ai choisi de travailler avec elle._
 
 [ml5js.org](https://ml5js.org/)
 
@@ -41,6 +41,10 @@ j’ai pensé au corps, et j’ai finalement décidé de créer une œuvre qui u
 My first idea was a “comic effect.”
 * The concept was that the camera detects a person and, whenever there is contact, a comic-style speech or effect bubble appears. 
 * I also considered applying a stylized comic-book filter directly to the camera feed.
+
+_Ma première idée était un « effet bande dessinée »._
+* _Le concept était que la caméra détecte une personne et qu’à chaque contact, une bulle ou un effet de style bande dessinée apparaisse._
+* _J’ai également envisagé d’appliquer un filtre bande dessinée stylisé directement sur le flux vidéo._
 
 
 ![09043174a63af669118dd86515f0963f](https://github.com/user-attachments/assets/880fd7b2-8d25-455d-8962-363b2b410afe)
