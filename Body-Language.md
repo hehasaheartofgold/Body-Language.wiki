@@ -86,6 +86,8 @@ I then added interactions between the hand’s keypoints and the sentences.
 * The French sentences move away when they get closer than a certain distance to a keypoint.
 * Under the same condition, the Korean sentences move toward the keypoint.
 
+![result1](https://github.com/user-attachments/assets/a5ffa7c4-f3b6-4c9c-8c3d-f7389d1eb4f2)
+![result2](https://github.com/user-attachments/assets/c73d3f2f-474b-4915-929d-13147b97487b)
 
 
 I increased the number of sentences and changed their colors to make the two languages harder to distinguish.
